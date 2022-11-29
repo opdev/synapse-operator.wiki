@@ -1,3 +1,4 @@
+```
 $ git checkout -b v0.0.0
 $ vim Makefile # Change VERSION
 $ make docker-build
@@ -8,5 +9,9 @@ $ make manifest-package
 $ make bundle-build
 $ git add -p
 $ git commit -m "Release v0.0.0"
-$ git tag v0.0.0
 $ git push
+```
+
+```
+$ git tag v0.0.0
+```
