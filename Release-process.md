@@ -34,3 +34,5 @@ $ make docker-push
 $ make manifest-package
 $ make bundle-build
 ```
+
+- Create GitHub release
