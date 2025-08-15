@@ -12,7 +12,7 @@ $ git checkout -b v0.0.0
 $ vim Makefile # Change VERSION
 $ make bundle manifest-package
 $ git add -p
-$ git commit -m "Release v0.0.0"
+$ git commit -s -m "Release v0.0.0"
 $ git push
 ```
 
